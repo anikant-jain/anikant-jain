@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="264" viewBox="0 0 920 264" role="img" aria-labelledby="title description">
   <title id="title">Anikant Jain</title>
-  <desc id="description">Full-stack web apps, applied AI, and prototypes. Violet and teal waves drift behind a signal diagram.</desc>
+  <desc id="description">Full-stack web apps, applied AI, and prototypes. Violet and teal waves drift behind an animated signal trace.</desc>
   <defs>
     <clipPath id="frame"><rect width="920" height="264" rx="20"/></clipPath>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
@@ -19,12 +19,25 @@
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M24 0H0V24" fill="none" stroke="#c6d3fa" stroke-opacity=".11"/>
     </pattern>
+    <path id="waveform" d="M610 122h53l13-21 20 43 25-55 18 60 20-38 10 11h94" pathLength="1000"/>
     <style>
       @keyframes breathe { 50% { transform: translateY(-9px); } }
       @keyframes pulse { 50% { opacity: .35; } }
+      @keyframes sweep {
+        0% { stroke-dashoffset: 115; opacity: 0; }
+        10% { opacity: 1; }
+        70% { opacity: 1; }
+        84%, 100% { stroke-dashoffset: -1000; opacity: 0; }
+      }
+      @keyframes radar {
+        0% { transform: scale(.52); opacity: .62; }
+        75%, 100% { transform: scale(1.18); opacity: 0; }
+      }
       @media (prefers-reduced-motion: no-preference) {
         .waves { animation: breathe 6s ease-in-out infinite; }
         .signal { animation: pulse 3s ease-in-out infinite; }
+        .trace { animation: sweep 4s linear infinite; }
+        .radar { transform-origin: 737px 122px; animation: radar 4s ease-out infinite; }
       }
     </style>
   </defs>
@@ -40,7 +53,9 @@
       <circle cx="737" cy="122" r="101" stroke-dasharray="3 7"/>
       <path d="M606 122h262m-131-98v196" stroke-opacity=".22"/>
     </g>
-    <path d="M610 122h53l13-21 20 43 25-55 18 60 20-38 10 11h94" fill="none" stroke="#71ead4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle class="radar" cx="737" cy="122" r="85" fill="none" stroke="#aa9afc" stroke-width="1.5" opacity="0"/>
+    <use href="#waveform" fill="none" stroke="#71ead4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <use class="trace" href="#waveform" fill="none" stroke="#ecfffa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="115 885" opacity="0"/>
     <circle cx="863" cy="122" r="5" fill="#a8ffef" class="signal"/>
     <circle cx="671" cy="61" r="3" fill="#c9baff"/>
     <circle cx="785" cy="174" r="3" fill="#c9baff"/>
