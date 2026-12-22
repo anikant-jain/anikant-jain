@@ -6,9 +6,14 @@
 
 </div>
 
-## About me
+## 🧭 About Me
 
-I build full-stack web apps and experiment with applied AI. My recent projects include a campus operations workspace and a landslide early-warning prototype that brings sensor readings and risk indicators into a single dashboard.
+I learn by **building complete projects**. My work spans full-stack web apps and applied AI, from a shared campus workspace to a landslide early-warning prototype.
+
+- 🔭 Building **[CampusSaathi AI](https://github.com/anikant-jain/campussaathi-ai)**, a campus workspace for students, faculty, and operations staff.
+- 🌱 Exploring **AI and IoT** through a [landslide early-warning dashboard](https://github.com/anikant-jain/landslide) that maps slope risks and simulates sensor readings and alerts.
+- ⚡ Working across the stack with **React and TypeScript** on the frontend and **Node.js, Express, Prisma, and SQLite** on the backend.
+- 🎯 My goal is to build **reliable, practical products** that help people make decisions from complex data.
 
 ## Featured projects
 
