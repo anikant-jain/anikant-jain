@@ -33,4 +33,10 @@ I build full-stack web apps and experiment with applied AI. My recent projects i
 
 ## GitHub activity
 
-[View my contributions and public repositories ↗](https://github.com/anikant-jain?tab=overview#year-list-container)
+<div align="center">
+
+<a href="https://github.com/anikant-jain#js-contribution-activity-description"><img src="https://streak-stats.demolab.com/?user=anikant-jain&amp;theme=tokyonight&amp;hide_border=true&amp;background=121427&amp;stroke=393653&amp;ring=9683f6&amp;fire=79e5d1&amp;currStreakLabel=79e5d1&amp;border_radius=12" width="100%" alt="GitHub contribution totals, current streak, and longest streak" /></a>
+
+[Contribution calendar ↗](https://github.com/anikant-jain#js-contribution-activity-description) · [All repositories ↗](https://github.com/anikant-jain?tab=repositories)
+
+</div>
