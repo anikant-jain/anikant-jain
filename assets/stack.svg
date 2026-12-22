@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="122" viewBox="0 0 920 122" role="img" aria-labelledby="title">
+  <title id="title">Frontend: TypeScript, React, Vite, Tailwind CSS. Backend: Node.js, Express, Prisma, SQLite. Prototyping: Python, Git.</title>
+  <rect x=".5" y=".5" width="919" height="121" rx="14" fill="#121427" stroke="#393653"/>
+  <path d="M324 22v78m345-78v78" stroke="#393653"/>
+  <g font-family="Consolas, monospace" font-size="15" font-weight="700" letter-spacing="1">
+    <text x="23" y="33" fill="#b8a6ff">FRONTEND</text>
+    <text x="345" y="33" fill="#85e4d7">BACKEND</text>
+    <text x="690" y="33" fill="#afbefd">PROTOTYPING</text>
+  </g>
+  <g font-family="system-ui, Segoe UI, sans-serif" font-size="17" fill="#efedfc">
+    <text x="23" y="65">TypeScript · React</text>
+    <text x="23" y="91">Vite · Tailwind CSS</text>
+    <text x="345" y="65">Node.js · Express</text>
+    <text x="345" y="91">Prisma · SQLite</text>
+    <text x="690" y="65">Python · Git</text>
+  </g>
+</svg>
