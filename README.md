@@ -34,7 +34,27 @@ I learn by **building complete projects**. My work spans full-stack web apps and
 
 ## Tech stack
 
-<img src="assets/stack.svg" width="100%" alt="Frontend: TypeScript, React, Vite, Tailwind CSS. Backend: Node.js, Express, Prisma, SQLite. Prototyping: Python and Git." />
+<table>
+<tr>
+<td width="42%" valign="top">
+<strong>Most Used</strong>
+<ul>
+<li><strong>TypeScript</strong> · primary language</li>
+<li><strong>React + Tailwind CSS</strong> · frontend</li>
+<li><strong>Node.js + Express</strong> · APIs</li>
+<li><strong>Prisma + SQLite</strong> · data</li>
+</ul>
+</td>
+<td width="58%" valign="middle" align="center">
+<img src="https://skillicons.dev/icons?i=ts,js,react,tailwind,nodejs,express,html,css,vite,python,git,github&amp;theme=dark&amp;perline=6" width="344" alt="TypeScript, JavaScript, React, Tailwind CSS, Node.js, Express, HTML, CSS, Vite, Python, Git, and GitHub" />
+<br />
+<img src="https://img.shields.io/badge/React%20Query-D12F50?style=for-the-badge&amp;logo=reactquery&amp;logoColor=white" alt="React Query" />
+<img src="https://img.shields.io/badge/Socket.IO-292E37?style=for-the-badge&amp;logo=socketdotio&amp;logoColor=white" alt="Socket.IO" />
+<img src="https://img.shields.io/badge/Prisma-295B48?style=for-the-badge&amp;logo=prisma&amp;logoColor=white" alt="Prisma" />
+<img src="https://img.shields.io/badge/SQLite-116D9C?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite" />
+</td>
+</tr>
+</table>
 
 ## 📊 GitHub Stats
 
