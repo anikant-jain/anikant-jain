@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="264" viewBox="0 0 920 264" role="img" aria-labelledby="title description">
   <title id="title">Anikant Jain</title>
-  <desc id="description">Full-stack web apps, applied AI, and prototypes. An animated laptop and desk fan sit to the right of the title on a forest-green and amber background.</desc>
+  <desc id="description">Full-stack web apps, applied AI, and prototypes. An animated laptop sits to the right of the title on a forest-green and amber background.</desc>
   <defs>
     <clipPath id="frame"><rect width="920" height="264" rx="20"/></clipPath>
     <linearGradient id="background" x1="0" y1="0" x2="920" y2="264" gradientUnits="userSpaceOnUse">
@@ -31,23 +31,15 @@
     <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
       <path d="M26 0H0V26" fill="none" stroke="#ccedd2" stroke-opacity=".09"/>
     </pattern>
-    <path id="blade" d="M3-5C3-13 10-23 17-23c8 0 10 9 6 15-4 6-12 8-18 6Z"/>
     <style>
-      @keyframes spin { to { transform: rotate(360deg); } }
       @keyframes cursor { 50% { opacity: .2; } }
-      @keyframes airflow {
-        0%, 100% { stroke-dashoffset: 18; opacity: .12; }
-        50% { stroke-dashoffset: 0; opacity: .68; }
-      }
       @keyframes trace {
         0% { stroke-dashoffset: 35; opacity: 0; }
         18%, 70% { opacity: 1; }
         88%, 100% { stroke-dashoffset: -175; opacity: 0; }
       }
       @media (prefers-reduced-motion: no-preference) {
-        .rotor { transform-origin: 0 0; animation: spin 2.8s linear infinite; }
         .cursor { animation: cursor 1.4s steps(1, end) infinite; }
-        .airflow { animation: airflow 3.2s ease-in-out infinite; }
         .trace { animation: trace 3.6s linear infinite; }
       }
     </style>
@@ -55,58 +47,36 @@
 
   <g clip-path="url(#frame)">
     <rect width="920" height="264" fill="url(#background)"/>
-    <ellipse cx="768" cy="92" rx="285" ry="178" fill="url(#lamp)"/>
+    <ellipse cx="715" cy="92" rx="285" ry="178" fill="url(#lamp)"/>
     <path d="M502 14H920V220H502Z" fill="url(#grid)"/>
     <path d="M469 211h451v53H417Z" fill="url(#desk)"/>
     <path d="M469 211h451" stroke="#7ba388" stroke-opacity=".32"/>
-    <ellipse cx="706" cy="209" rx="181" ry="13" fill="#071410" opacity=".68"/>
+    <ellipse cx="705" cy="209" rx="154" ry="13" fill="#071410" opacity=".68"/>
 
-    <g fill="none" stroke="#cfdfb3" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 8" opacity=".22" class="airflow">
-      <path d="M804 94c-12 0-12-13-28-13"/>
-      <path d="M801 108c-14 0-19-7-31-7"/>
-      <path d="M804 122h-28"/>
-    </g>
+    <g transform="translate(36 0)">
+      <rect x="559" y="48" width="219" height="139" rx="13" fill="#0a1411" stroke="#88a991" stroke-width="2"/>
+      <rect x="568" y="57" width="201" height="121" rx="7" fill="url(#screen)" stroke="#314d3d"/>
+      <circle cx="669" cy="52.5" r="1.5" fill="#5e8070"/>
 
-    <rect x="559" y="48" width="219" height="139" rx="13" fill="#0a1411" stroke="#88a991" stroke-width="2"/>
-    <rect x="568" y="57" width="201" height="121" rx="7" fill="url(#screen)" stroke="#314d3d"/>
-    <circle cx="669" cy="52.5" r="1.5" fill="#5e8070"/>
+      <path d="M568 75h201m-78 0v103" stroke="#577362" stroke-opacity=".52"/>
+      <circle cx="580" cy="66.5" r="2.5" fill="#f0ab67"/>
+      <circle cx="589" cy="66.5" r="2.5" fill="#b3d2a1"/>
+      <circle cx="598" cy="66.5" r="2.5" fill="#5b9980"/>
 
-    <path d="M568 75h201m-78 0v103" stroke="#577362" stroke-opacity=".52"/>
-    <circle cx="580" cy="66.5" r="2.5" fill="#f0ab67"/>
-    <circle cx="589" cy="66.5" r="2.5" fill="#b3d2a1"/>
-    <circle cx="598" cy="66.5" r="2.5" fill="#5b9980"/>
+      <path d="m582 94 5 5-5 5m9 0h7" fill="none" stroke="#f4c17c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M583 118h47m-36 12h58m-58 12h35m-46 12h28" stroke="#b5d1a4" stroke-opacity=".73" stroke-width="3" stroke-linecap="round"/>
+      <path d="M634 118h29m-28 24h23" stroke="#f5bf7c" stroke-opacity=".86" stroke-width="3" stroke-linecap="round"/>
+      <rect x="615" y="151" width="7" height="6" rx="1" fill="#efd395" class="cursor"/>
 
-    <path d="m582 94 5 5-5 5m9 0h7" fill="none" stroke="#f4c17c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M583 118h47m-36 12h58m-58 12h35m-46 12h28" stroke="#b5d1a4" stroke-opacity=".73" stroke-width="3" stroke-linecap="round"/>
-    <path d="M634 118h29m-28 24h23" stroke="#f5bf7c" stroke-opacity=".86" stroke-width="3" stroke-linecap="round"/>
-    <rect x="615" y="151" width="7" height="6" rx="1" fill="#efd395" class="cursor"/>
+      <path d="M700 111h59m-59 18h59m-59 18h59" stroke="#6a8877" stroke-opacity=".4"/>
+      <path d="M700 142h9l7-10 9 5 9-20 7 10 7-14 11 4" fill="none" stroke="#8ccca6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M700 142h9l7-10 9 5 9-20 7 10 7-14 11 4" pathLength="175" fill="none" stroke="#f8d493" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="35 140" opacity="0" class="trace"/>
 
-    <path d="M700 111h59m-59 18h59m-59 18h59" stroke="#6a8877" stroke-opacity=".4"/>
-    <path d="M700 142h9l7-10 9 5 9-20 7 10 7-14 11 4" fill="none" stroke="#8ccca6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M700 142h9l7-10 9 5 9-20 7 10 7-14 11 4" pathLength="175" fill="none" stroke="#f8d493" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="35 140" opacity="0" class="trace"/>
-
-    <path d="M558 185h221l20 13c-1 5-7 9-14 9H552c-7 0-13-4-14-9Z" fill="url(#case)" stroke="#334b3d" stroke-linejoin="round"/>
-    <path d="M538 198h261m-154-10h47l8 8h-63Z" fill="#779583" stroke="#445f50" stroke-width="1.2" stroke-linejoin="round"/>
-    <path d="M555 192h71m88 0h71" stroke="#3d5a4a" stroke-width="2" stroke-dasharray="6 4"/>
-    <path d="M649 199h39" stroke="#d4e0c5" stroke-opacity=".75" stroke-width="2" stroke-linecap="round"/>
-    <circle cx="777" cy="202.5" r="1.5" fill="#e9d9a8" class="cursor"/>
-
-    <path d="M846 153v29l12 14h-29l10-14v-29Z" fill="#456858" stroke="#88a992" stroke-width="1.3"/>
-    <path d="M819 202c0-4 4-7 9-7h28c5 0 9 3 9 7v3h-46Z" fill="#668d76" stroke="#a6bea2" stroke-width="1.2"/>
-    <g transform="translate(842 121)">
-      <circle r="42" fill="#253c31" stroke="#a7bd98" stroke-width="2"/>
-      <circle r="36" fill="#14271e" stroke="#597e65" stroke-width="1.3"/>
-      <g class="rotor" fill="#e1b579" stroke="#ffda9b" stroke-opacity=".65" stroke-width=".7">
-        <use href="#blade"/>
-        <use href="#blade" transform="rotate(90)"/>
-        <use href="#blade" transform="rotate(180)"/>
-        <use href="#blade" transform="rotate(270)"/>
-      </g>
-      <circle r="31" fill="none" stroke="#c3d1b0" stroke-opacity=".22"/>
-      <circle r="22" fill="none" stroke="#c3d1b0" stroke-opacity=".18"/>
-      <path d="M-27-27 27 27m-54 0 54-54m-66 27h78m-39-39v78" stroke="#d9e1c3" stroke-opacity=".19"/>
-      <circle r="7" fill="#597c65" stroke="#cae0c2"/>
-      <circle r="2" fill="#f6cf8d"/>
+      <path d="M558 185h221l20 13c-1 5-7 9-14 9H552c-7 0-13-4-14-9Z" fill="url(#case)" stroke="#334b3d" stroke-linejoin="round"/>
+      <path d="M538 198h261m-154-10h47l8 8h-63Z" fill="#779583" stroke="#445f50" stroke-width="1.2" stroke-linejoin="round"/>
+      <path d="M555 192h71m88 0h71" stroke="#3d5a4a" stroke-width="2" stroke-dasharray="6 4"/>
+      <path d="M649 199h39" stroke="#d4e0c5" stroke-opacity=".75" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="777" cy="202.5" r="1.5" fill="#e9d9a8" class="cursor"/>
     </g>
   </g>
 
