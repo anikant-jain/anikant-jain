@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="264" viewBox="0 0 920 264" role="img" aria-labelledby="title description">
   <title id="title">Anikant Jain</title>
-  <desc id="description">Full-stack web apps, applied AI, and prototypes. An animated laptop sits to the right of the title on a forest-green and amber background.</desc>
+  <desc id="description">Full-stack web apps, applied AI, and prototypes. A laptop types code on its screen to the right of the title on a forest-green and amber background.</desc>
   <defs>
     <clipPath id="frame"><rect width="920" height="264" rx="20"/></clipPath>
     <linearGradient id="background" x1="0" y1="0" x2="920" y2="264" gradientUnits="userSpaceOnUse">
@@ -31,6 +31,12 @@
     <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
       <path d="M26 0H0V26" fill="none" stroke="#ccedd2" stroke-opacity=".09"/>
     </pattern>
+    <clipPath id="typed-code">
+      <rect class="type-line-one" x="581" y="89" width="78" height="13"/>
+      <rect class="type-line-two" x="581" y="106" width="84" height="13"/>
+      <rect class="type-line-three" x="581" y="123" width="96" height="13"/>
+      <rect class="type-line-four" x="581" y="140" width="12" height="13"/>
+    </clipPath>
     <style>
       @keyframes cursor { 50% { opacity: .2; } }
       @keyframes trace {
@@ -38,9 +44,40 @@
         18%, 70% { opacity: 1; }
         88%, 100% { stroke-dashoffset: -175; opacity: 0; }
       }
+      @keyframes type-one {
+        0%, 6% { width: 0; }
+        22%, 100% { width: 78px; }
+      }
+      @keyframes type-two {
+        0%, 24% { width: 0; }
+        41%, 100% { width: 84px; }
+      }
+      @keyframes type-three {
+        0%, 43% { width: 0; }
+        62%, 100% { width: 96px; }
+      }
+      @keyframes type-four {
+        0%, 64% { width: 0; }
+        68%, 100% { width: 12px; }
+      }
+      @keyframes caret-position {
+        0%, 6% { transform: translate(0, 0); animation-timing-function: steps(13, end); }
+        22% { transform: translate(78px, 0); animation-timing-function: steps(1, end); }
+        24% { transform: translate(0, 17px); animation-timing-function: steps(14, end); }
+        41% { transform: translate(84px, 17px); animation-timing-function: steps(1, end); }
+        43% { transform: translate(0, 34px); animation-timing-function: steps(16, end); }
+        62% { transform: translate(96px, 34px); animation-timing-function: steps(1, end); }
+        64% { transform: translate(0, 51px); animation-timing-function: steps(2, end); }
+        68%, 100% { transform: translate(12px, 51px); }
+      }
       @media (prefers-reduced-motion: no-preference) {
         .cursor { animation: cursor 1.4s steps(1, end) infinite; }
         .trace { animation: trace 3.6s linear infinite; }
+        .type-line-one { animation: type-one 8s steps(13, end) infinite; }
+        .type-line-two { animation: type-two 8s steps(14, end) infinite; }
+        .type-line-three { animation: type-three 8s steps(16, end) infinite; }
+        .type-line-four { animation: type-four 8s steps(2, end) infinite; }
+        .typing-caret { animation: caret-position 8s infinite; }
       }
     </style>
   </defs>
@@ -51,9 +88,9 @@
     <path d="M502 14H920V220H502Z" fill="url(#grid)"/>
     <path d="M469 211h451v53H417Z" fill="url(#desk)"/>
     <path d="M469 211h451" stroke="#7ba388" stroke-opacity=".32"/>
-    <ellipse cx="705" cy="209" rx="154" ry="13" fill="#071410" opacity=".68"/>
+    <ellipse cx="705" cy="209" rx="166" ry="13" fill="#071410" opacity=".68"/>
 
-    <g transform="translate(36 0)">
+    <g transform="translate(704 207) scale(1.14) translate(-668 -207)">
       <rect x="559" y="48" width="219" height="139" rx="13" fill="#0a1411" stroke="#88a991" stroke-width="2"/>
       <rect x="568" y="57" width="201" height="121" rx="7" fill="url(#screen)" stroke="#314d3d"/>
       <circle cx="669" cy="52.5" r="1.5" fill="#5e8070"/>
@@ -63,10 +100,15 @@
       <circle cx="589" cy="66.5" r="2.5" fill="#b3d2a1"/>
       <circle cx="598" cy="66.5" r="2.5" fill="#5b9980"/>
 
-      <path d="m582 94 5 5-5 5m9 0h7" fill="none" stroke="#f4c17c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M583 118h47m-36 12h58m-58 12h35m-46 12h28" stroke="#b5d1a4" stroke-opacity=".73" stroke-width="3" stroke-linecap="round"/>
-      <path d="M634 118h29m-28 24h23" stroke="#f5bf7c" stroke-opacity=".86" stroke-width="3" stroke-linecap="round"/>
-      <rect x="615" y="151" width="7" height="6" rx="1" fill="#efd395" class="cursor"/>
+      <g clip-path="url(#typed-code)" xml:space="preserve" fill="#d6e5cd" font-family="Consolas, monospace" font-size="10" font-weight="600">
+        <text x="581" y="99" textLength="78" lengthAdjust="spacingAndGlyphs"><tspan fill="#f4c17c">const</tspan> app = {</text>
+        <text x="581" y="116" textLength="84" lengthAdjust="spacingAndGlyphs">  ui: <tspan fill="#a9dcad">'React'</tspan>,</text>
+        <text x="581" y="133" textLength="96" lengthAdjust="spacingAndGlyphs">  api: <tspan fill="#a9dcad">'Node.js'</tspan></text>
+        <text x="581" y="150" textLength="12" lengthAdjust="spacingAndGlyphs">};</text>
+      </g>
+      <g class="typing-caret" transform="translate(12 51)">
+        <rect x="582" y="90" width="2" height="11" rx="1" fill="#f4c17c" class="cursor"/>
+      </g>
 
       <path d="M700 111h59m-59 18h59m-59 18h59" stroke="#6a8877" stroke-opacity=".4"/>
       <path d="M700 142h9l7-10 9 5 9-20 7 10 7-14 11 4" fill="none" stroke="#8ccca6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
