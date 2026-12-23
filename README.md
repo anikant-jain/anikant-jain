@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Anikant Jain — Full-stack web apps, applied AI, and prototypes" />
+<img src="https://raw.githubusercontent.com/anikant-jain/anikant-jain/main/assets/banner.svg?v=4dbb9e1" width="100%" alt="Anikant Jain — Full-stack web apps, applied AI, and prototypes" />
 
 [Featured projects](#featured-projects) · [Tech stack](#tech-stack) · [GitHub stats](#-github-stats)
 
